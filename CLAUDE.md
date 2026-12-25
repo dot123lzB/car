@@ -104,9 +104,10 @@ Major conclusions and technology assumptions carry a class and a horizon (curren
 ## 9. Code
 
 ```bash
-uv sync --locked                          # build the environment from uv.lock
-uv run --locked pytest                    # run every test
-uv run --locked python -m car.top_speed   # print the reference case
+uv sync --locked                             # build the environment from uv.lock
+uv run --locked pytest                       # run every test
+uv run --locked python -m car.top_speed      # print the reference case
+uv run --locked python -m car.mission_check  # print the mission feasibility figures
 ```
 
 - Source is in `src/car/`, tests in `tests/`. Functions take and return SI values. Docstrings give units, sign conventions, assumptions and limits.
